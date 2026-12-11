@@ -37,7 +37,7 @@ Verify all scripts and run the API client locally from the repository root:
 ./ShellScripts/repo_health_check.sh
 
 # Run Python GitHub API script (pass your own GitHub username as argument)
-python3 API/fetch_github_api.py <your-github-username>
+python3 API/fetch_github_api.py <niharikamishra2910>
 ```
 
 ---
