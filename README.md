@@ -43,9 +43,9 @@ python3 API/fetch_github_api.py <your-github-username>
 ---
 
 ## Author
-- **Name:** Pranshu *(update with your full name)*
-- **GitHub:** `https://github.com/<your-github-username>`
-- **LinkedIn:** `https://www.linkedin.com/in/<your-linkedin-handle>`
+- **Name:** Niharika Mishra
+- **GitHub:** `https://github.com/niharikamishra2910`
+- **LinkedIn:** `https://www.linkedin.com/in/`
 =======
 # developer-portfolio
 >>>>>>> 193717c2b09cda2989870849f70414b6bff6a9f4
