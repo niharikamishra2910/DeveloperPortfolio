@@ -45,7 +45,7 @@ python3 API/fetch_github_api.py <your-github-username>
 ## Author
 - **Name:** Niharika Mishra
 - **GitHub:** `https://github.com/niharikamishra2910`
-- **LinkedIn:** `https://www.linkedin.com/in/`
+- **LinkedIn:** `https://www.linkedin.com/in/niharika-mishra-527337453?utm_source=share_via&utm_content=profile&utm_medium=member_android`
 =======
 # developer-portfolio
 >>>>>>> 193717c2b09cda2989870849f70414b6bff6a9f4
