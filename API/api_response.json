@@ -1,6 +1,6 @@
 {
   "fetched_at_utc": "2026-11-29T15:05:41.653684+00:00",
-  "endpoint": "https://api.github.com/users/pranshu-bO",
+  "endpoint": "https://api.github.com/users/niharikamishra2910",
   "user": {
     "login": "niharikamishra2910",
     "name": "Niharika Mishra",
@@ -8,38 +8,38 @@
     "public_repos": 9,
     "followers": 1,
     "following": 6,
-    "html_url": "https://github.com/pranshu-bO"
+    "html_url": "https://github.com/niharikamishra2910"
   },
   "recent_repositories": [
     {
       "name": "Personal-Expense-Tracker-Dictionary",
       "language": "Python",
       "stargazers_count": 0,
-      "html_url": "https://github.com/pranshu-bO/Personal-Expense-Tracker-Dictionary"
+      "html_url": "https://github.com/niharikamishra2910/Personal-Expense-Tracker-Dictionary"
     },
     {
       "name": "weather-api",
       "language": "Python",
       "stargazers_count": 0,
-      "html_url": "https://github.com/pranshu-bO/weather-api"
+      "html_url": "https://github.com/niharikamishra2910/weather-api"
     },
     {
       "name": "Dark-pattern-chrome-extension",
       "language": "JavaScript",
       "stargazers_count": 0,
-      "html_url": "https://github.com/pranshu-bO/Dark-pattern-chrome-extension"
+      "html_url": "https://github.com/niharikamishra2910/Dark-pattern-chrome-extension"
     },
     {
       "name": "my_first_repo",
       "language": "Python",
       "stargazers_count": 0,
-      "html_url": "https://github.com/pranshu-bO/my_first_repo"
+      "html_url": "https://github.com/niharikamishra2910/my_first_repo"
     },
     {
       "name": "developer-portfolio",
       "language": null,
       "stargazers_count": 0,
-      "html_url": "https://github.com/pranshu-bO/developer-portfolio"
+      "html_url": "https://github.com/niharikamishra2910/developer-portfolio"
     }
   ]
 }
